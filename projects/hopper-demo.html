@@ -25,6 +25,7 @@
       <a href="../index.html#leadership">Leadership</a>
       <a href="../index.html#experience">Experience</a>
       <a href="../index.html#skills">Skills</a>
+      <!-- <a href="../index.html#certificates">Certs</a> -->
       <a href="../index.html#contact">Contact</a>
     </nav>
   </header>
@@ -50,47 +51,101 @@
           <h2>Overview</h2>
           <div class="prose">
             <p>
-              Hopper Demo is BDR's scale testbed for the systems a flight vehicle needs:
-              landing suspension, guidance and control, thrust vectoring, flight dynamics, and
-              flight computers. A hopper takes off vertically, flies a short controlled hop,
-              and lands on its own legs. Doing that at small scale lets the team prove those
-              systems where mistakes are cheap, before they're trusted on full-size hardware.
+              Hopper Demo is BDR's scale testbed for the systems a flight vehicle needs: landing suspension, guidance and control, thrust vectoring, flight dynamics, and flight computers. A hopper takes off vertically, flies a short controlled hop, and lands on its own legs.
             </p>
             <p>
-              The demo is sized to behave like a scaled-down version of the full hopper, so the
-              control problem we solve here carries over to the real vehicle.
+              Doing that at small scale lets the team prove those systems where mistakes are cheap, before they're trusted on full-size hardware.
             </p>
           </div>
         </section>
         <section class="detail-section reveal">
-          <h2>What I did</h2>
+          <h2>How it started</h2>
           <div class="prose">
             <p>
-              As team lead, most of my work happens at the interfaces. Every BDR subteam owns
-              part of the vehicle, so I work with their co-leads to make sure those parts fit
-              together mechanically, electrically, and in software.
+              The idea came up while I was prototyping ways to support our full-scale hopper in flight. I realized we should be testing all of it at a smaller scale, instead of guessing at what industry does and running with that.
+            </p>
+            <p>
+              I took the idea to the team leads with a pitch deck, including demo videos from other collegiate teams that had already done the same thing.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Scoping it down</h2>
+          <div class="prose">
+            <p>
+              At first I wanted to go all out: a fairly large vehicle with a changing mass, a shifting center of gravity, and RCS thrusters, just like the real hopper. After talking it through with my fellow co-leads, we agreed that was too many systems at once. First we had to prove we could get something to fly.
+            </p>
+            <p>
+              We chose a static frame, with no moving mass, built purely to test the GNC code. The dynamic mass and center of gravity are shelved for Hopper Demo V2.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Building the team</h2>
+          <div class="prose">
+            <p>
+              I pitched the subteam to new members at meetings and recruitment events, and brought about ten people on to design and build it. I started them on trade studies: servos or linear actuators for thrust vectoring, which motor, which electronics, which materials, and so on.
+            </p>
+            <p>
+              Each study was presented to the whole subteam, with the BDR co-leads there to add ideas and keep the demo in line with our current picture of the full-scale hopper.
+            </p>
+            <p>
+              I then split the group into electronics, structures, and dynamics teams. I took the lead systems engineer role, since I knew the general direction the project had to take and someone needed to oversee every system to get it there.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Design</h2>
+          <div class="prose">
+            <p>
+              Two decisions shaped the vehicle:
             </p>
             <ul>
-              <li><strong>Interface control document.</strong> I wrote the ICD that defines how
-                structures, electronics, and telemetry connect: what goes where, who owns
-                each interface, and what each side can expect from the other.</li>
-              <li><strong>Trade studies on motor selection.</strong> We ran trade studies and
-                reviews to pick a motor that puts the vehicle's thrust-to-weight ratio near 1.5.
-                It has to be above 1 to leave the ground at all. The extra margin is what the
-                thrust vectoring uses to steer while the vehicle is still climbing.</li>
-              <li><strong>Budget.</strong> I kept the whole vehicle inside an $800 budget, which
-                shaped a lot of the trades.</li>
-              <li><strong>Design review.</strong> I presented the preliminary design review (PDR)
-                to a panel of collegiate engineers and advisors.</li>
+              <li><strong>Linear actuators</strong> for thrust vectoring, to mirror how the real hopper will steer.</li>
+              <li><strong>A coaxial contra-rotating pusher motor,</strong> to simulate the dynamics of our rocket engine and give us roll control in place of RCS. We sized it for a thrust-to-weight ratio near 1.5: above 1 to leave the ground, with margin left to steer while still climbing.</li>
+            </ul>
+            <p>
+              Much of my own design work was in dynamics and propulsion. With two teammates, I designed a thrust plate that gimbals on a U-joint, with heim joints to attach the linear actuators.
+            </p>
+            <p>
+              We spent about a month and a half going through designs, critiquing them, and building on each iteration while balancing manufacturability, weight, cost, rigidity, and an $800 budget. In weekly meetings each team showed its progress, and we worked out how the designs would fit together. As systems engineer, that meant a lot of critique, quick thinking, and deep probing to decide whether a design was fit to fly.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Design reviews</h2>
+          <div class="prose">
+            <p>
+              Before going too far, I presented the preliminary design review (PDR) to my fellow co-leads and to one of our sponsors, a director in CU Boulder's Department of Mechanical Engineering. We got useful feedback, particularly on the linear actuators, then went deep into CAD on the more intricate systems.
+            </p>
+            <p>
+              A later revision moved to slimmer carbon fiber tubes. The weight we saved let us buy a cheaper motor. We then presented the critical design review (CDR), got the go-ahead, and started ordering parts.
+            </p>
+            <p>
+              While the CAD was being revised, I wrote the interface control document (ICD) and the assembly documents for every system.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Lessons learned</h2>
+          <div class="prose">
+            <ul>
+              <li><strong>Deadlines move.</strong> You have to adapt.</li>
+              <li><strong>Double-check everyone's work.</strong> I didn't check the clearance on some parts, they didn't fit as intended, and assembly was delayed.</li>
+              <li><strong>Check in constantly.</strong> It keeps people motivated and on track, and shows you early where a deadline has to move.</li>
+              <li><strong>Small details matter.</strong> Structures was working in imperial units and propulsion in SI. We spent a day converting the CAD to SI.</li>
+              <li><strong>Teams have to work in parallel.</strong> While the hardware came together, I was briefing our GNC and software team on what Hopper Demo will need them to do.</li>
             </ul>
           </div>
         </section>
         <section class="detail-section reveal">
-          <h2>Results</h2>
+          <h2>Where it stands</h2>
           <div class="prose">
             <p>
-              We reached a preliminary design that hit the scale targets without going over
-              budget, and passed PDR. The next phase is manufacturing.
+              Parts are ordered, and I'm finishing assembly with another student who is staying over winter break. We're targeting a first flight in the first week of January 2027.
+            </p>
+            <p>
+              My original schedule had us flying in the second week of December. Shipping delays, last-minute CAD changes, and some lost momentum near the end pushed the maiden flight back.
             </p>
           </div>
         </section>
@@ -99,11 +154,13 @@
       <aside class="panel spec-panel">
         <p class="label accent">At a glance</p>
         <dl class="spec">
-          <dt>Role</dt><dd>Team Lead</dd>
+          <dt>Role</dt><dd>Team Lead, Lead Systems Engineer</dd>
           <dt>Team</dt><dd>~10 engineers</dd>
           <dt>Budget</dt><dd>$800</dd>
           <dt>Target T/W</dt><dd>≈ 1.5</dd>
-          <dt>Status</dt><dd>Preliminary design review complete</dd>
+          <dt>Thrust vectoring</dt><dd>Linear actuators, U-joint gimbal</dd>
+          <dt>Motor</dt><dd>Coaxial contra-rotating pusher</dd>
+          <dt>Status</dt><dd>CDR passed, in assembly</dd>
         </dl>
       </aside>
     </div>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DemoSat | Marco Villasuso</title>
+  <meta name="description" content="A high-altitude balloon payload for an ozone experiment. I led a team of five through its design, build, and testing, and it flew to about 97,000 ft." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="detail-page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="nav scrolled">
+    <a href="../index.html" class="nav-logo">M. Villasuso</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#education">Education</a>
+      <a href="../index.html#projects" class="active">Projects</a>
+      <a href="../index.html#leadership">Leadership</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="section detail" id="top">
+    <a href="../index.html#projects" class="back-link">← All projects</a>
+
+    <div class="detail-head">
+      <div class="panel-head">
+        <p class="label accent">NASA DemoSat / Design Lead</p>
+      </div>
+      <h1>DemoSat</h1>
+      <p class="detail-lede">A high-altitude balloon payload for an ozone experiment. I led a team of five through its design, build, and testing, and it flew to about 97,000 ft.</p>
+      <ul class="tags">
+        <li>Payload Design</li><li>Pneumatics</li><li>Environmental Testing</li><li>Leadership</li>
+      </ul>
+    </div>
+
+    <div class="detail-layout">
+      <div class="detail-body panel">
+        <section class="detail-section reveal">
+          <h2>Overview</h2>
+          <div class="prose">
+            <p>
+              DemoSat is a student payload program where teams build an experiment that rides a
+              weather balloon to the edge of space. Ours was an ozone experiment. The payload
+              carried ozone sensors, a test chamber, and a small supply of R-1234yf gas plumbed
+              in through valves, all run by an onboard flight computer.
+            </p>
+            <p>
+              It was my second semester in DemoSat and my first as design lead. I led a team of
+              five through design, manufacturing, testing, and assembly.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Design</h2>
+          <div class="prose">
+            <p>
+              Our first concept was hexagonal. That shape gave us a simple, radially symmetric
+              center of gravity, plenty of internal space, and room for ozone to diffuse in. The
+              R-1234yf was stored in a modified lighter body and released through electric valves.
+            </p>
+            <p>
+              We revised it into a box, and the box had clear trade-offs:
+            </p>
+            <ul>
+              <li><strong>Better:</strong> easier temperature control, and the dimensions now fit
+                inside the program's size limits.</li>
+              <li><strong>Worse:</strong> tighter internal space and tolerances, and a center of
+                gravity that took more work to balance.</li>
+            </ul>
+            <p>
+              Then the electric valves didn't arrive in time. We switched to mechanical valves and
+              measured and sketched them so we could design the plumbing around them.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Building it</h2>
+          <div class="prose">
+            <p>
+              We built everything around the test chamber. The chamber and its adapters were
+              designed first, then the supporting systems: the R-1234yf container, the flight
+              computer, and the plumbing. We reused old components wherever we could. The
+              pneumatics gave us the most trouble.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Testing</h2>
+          <div class="prose">
+            <p>
+              Before flight we put the components through the conditions they would see on the
+              way up:
+            </p>
+            <ul>
+              <li><strong>Cold:</strong> tested in dry ice.</li>
+              <li><strong>Vacuum:</strong> tested in a vacuum chamber.</li>
+              <li><strong>UV:</strong> left out in direct sun.</li>
+              <li><strong>Ozone:</strong> checked that the sensors responded to ozone.</li>
+              <li><strong>Swing and drop:</strong> checked that the payload survives being swung
+                under the balloon and hitting the ground on landing.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Assembly &amp; flight</h2>
+          <div class="prose">
+            <p>
+              Assembly started with the electronics, then the sensors, pneumatics, and test
+              chamber, and finished with the gas lines. Every part was superglued to the foam
+              structure and then covered with hot glue for extra protection. We ran a final full
+              system test before flight. The payload flew to about 97,000 ft above sea level.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel spec-panel">
+        <p class="label accent">At a glance</p>
+        <dl class="spec">
+          <dt>Role</dt><dd>Design Lead</dd>
+          <dt>Team</dt><dd>5 people</dd>
+          <dt>Platform</dt><dd>High-altitude balloon</dd>
+          <dt>Peak altitude</dt><dd>~97,000 ft ASL</dd>
+          <dt>Tests</dt><dd>Cold, vacuum, UV, ozone, swing, drop</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="detail-section reveal">
+      <h2>Gallery</h2>
+      <div class="gallery gallery-wide">
+        <figure><img src="../assets/img/demosat/1.jpg" alt="Assembled DemoSat payload" loading="lazy" /><figcaption>Flight payload, fully assembled</figcaption></figure>
+        <figure><img src="../assets/img/demosat/2.jpg" alt="Sensor board on the flight computer" loading="lazy" /><figcaption>Sensor board on the flight computer</figcaption></figure>
+        <figure><img src="../assets/img/demosat/3.jpg" alt="Whiteboard sketch of the hexagonal concept" loading="lazy" /><figcaption>Early hexagonal concept and mass budget</figcaption></figure>
+        <figure><img src="../assets/img/demosat/4.jpg" alt="Foam-lined box structure" loading="lazy" /><figcaption>Revised box structure</figcaption></figure>
+        <figure><img src="../assets/img/demosat/5.jpg" alt="Mechanical valves" loading="lazy" /><figcaption>Mechanical valves that replaced the electric ones</figcaption></figure>
+        <figure><img src="../assets/img/demosat/6.jpg" alt="Gas reservoir with valve and servo" loading="lazy" /><figcaption>Gas reservoir, valve, and servo</figcaption></figure>
+        <figure><img src="../assets/img/demosat/7.jpg" alt="Vacuum chamber test" loading="lazy" /><figcaption>Vacuum chamber test</figcaption></figure>
+        <figure><img src="../assets/img/demosat/8.jpg" alt="Ozone sensor serial output" loading="lazy" /><figcaption>Ozone sensor readings during testing</figcaption></figure>
+        <figure><img src="../assets/img/demosat/9.jpg" alt="Payload powered on in the dark" loading="lazy" /><figcaption>Payload powered up</figcaption></figure>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="More projects">
+      <a class="panel pager-link" href="regen-mk2.html"><span class="label">← Previous</span><strong>Regen Mk II</strong></a>
+      <a class="panel pager-link pager-next" href="rc-jet.html"><span class="label">Next →</span><strong>RC Jet</strong></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Marco Villasuso / Boulder, CO</p>
+  </footer>
+
+  <script src="../js/stars.js"></script>
+  <script src="../js/fx.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

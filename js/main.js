@@ -62,7 +62,7 @@
   document.querySelectorAll("section[id]").forEach((s) => sectionObs.observe(s));
 
   // Missing images become a placeholder that shows the expected file path
-  document.querySelectorAll(".gallery img").forEach((img) => {
+  document.querySelectorAll(".gallery img, .card-thumb img").forEach((img) => {
     const swap = () => {
       const ph = document.createElement("div");
       ph.className = "img-placeholder";

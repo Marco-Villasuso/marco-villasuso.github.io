@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hopper Demo | Marco Villasuso</title>
+  <meta name="description" content="A scale vertical-takeoff, vertical-landing testbed for the guidance, control, and thrust vectoring a full-size hopper will need." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="detail-page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="nav scrolled">
+    <a href="../index.html" class="nav-logo">M. Villasuso</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#education">Education</a>
+      <a href="../index.html#projects" class="active">Projects</a>
+      <a href="../index.html#leadership">Leadership</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="section detail" id="top">
+    <a href="../index.html#projects" class="back-link">← All projects</a>
+
+    <div class="detail-head">
+      <div class="panel-head">
+        <p class="label accent">Big Dumb Rockets / Team Lead</p>
+        <span class="label">Aug 2025 – Present</span>
+      </div>
+      <h1>Hopper Demo</h1>
+      <p class="detail-lede">A scale vertical-takeoff, vertical-landing testbed for the guidance, control, and thrust vectoring a full-size hopper will need.</p>
+      <ul class="tags">
+        <li>Systems Integration</li><li>GNC</li><li>TVC</li><li>Leadership</li>
+      </ul>
+    </div>
+
+    <div class="detail-layout">
+      <div class="detail-body panel">
+        <section class="detail-section reveal">
+          <h2>Overview</h2>
+          <div class="prose">
+            <p>
+              Hopper Demo is BDR's scale testbed for the systems a flight vehicle needs:
+              landing suspension, guidance and control, thrust vectoring, flight dynamics, and
+              flight computers. A hopper takes off vertically, flies a short controlled hop,
+              and lands on its own legs. Doing that at small scale lets the team prove those
+              systems where mistakes are cheap, before they're trusted on full-size hardware.
+            </p>
+            <p>
+              The demo is sized to behave like a scaled-down version of the full hopper, so the
+              control problem we solve here carries over to the real vehicle.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>What I did</h2>
+          <div class="prose">
+            <p>
+              As team lead, most of my work happens at the interfaces. Every BDR subteam owns
+              part of the vehicle, so I work with their co-leads to make sure those parts fit
+              together mechanically, electrically, and in software.
+            </p>
+            <ul>
+              <li><strong>Interface control document.</strong> I wrote the ICD that defines how
+                structures, electronics, and telemetry connect: what goes where, who owns
+                each interface, and what each side can expect from the other.</li>
+              <li><strong>Trade studies on motor selection.</strong> We ran trade studies and
+                reviews to pick a motor that puts the vehicle's thrust-to-weight ratio near 1.5.
+                It has to be above 1 to leave the ground at all. The extra margin is what the
+                thrust vectoring uses to steer while the vehicle is still climbing.</li>
+              <li><strong>Budget.</strong> I kept the whole vehicle inside an $800 budget, which
+                shaped a lot of the trades.</li>
+              <li><strong>Design review.</strong> I presented the preliminary design review (PDR)
+                to a panel of collegiate engineers and advisors.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Results</h2>
+          <div class="prose">
+            <p>
+              We reached a preliminary design that hit the scale targets without going over
+              budget, and passed PDR. The next phase is manufacturing.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel spec-panel">
+        <p class="label accent">At a glance</p>
+        <dl class="spec">
+          <dt>Role</dt><dd>Team Lead</dd>
+          <dt>Team</dt><dd>~10 engineers</dd>
+          <dt>Budget</dt><dd>$800</dd>
+          <dt>Target T/W</dt><dd>≈ 1.5</dd>
+          <dt>Status</dt><dd>Preliminary design review complete</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="detail-section reveal">
+      <h2>Gallery</h2>
+      <div class="gallery gallery-wide">
+        <figure><img src="../assets/img/hopper/hoppa demo.png" alt="Hopper Demo" loading="lazy" /><figcaption>Isometric CAD View</figcaption></figure>
+        <figure><img src="../assets/img/hopper/2.jpg" alt="Hopper Demo" loading="lazy" /><figcaption>Coming soon</figcaption></figure>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="More projects">
+      <span></span>
+      <a class="panel pager-link pager-next" href="capacitive-fill.html"><span class="label">Next →</span><strong>Capacitive Fill</strong></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Marco Villasuso / Boulder, CO</p>
+  </footer>
+
+  <script src="../js/stars.js"></script>
+  <script src="../js/fx.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

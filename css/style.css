@@ -275,17 +275,71 @@ h1, h2, h3, h4 {
 .gpa-note { display: block; }
 
 /* ============ Projects ============ */
-.project {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(24px, 4vw, 44px);
+/* Group sub-heading: "Big Dumb Rockets", "Independent" */
+.group-head {
+  display: flex;
   align-items: center;
-  margin-bottom: 32px;
-  scroll-margin-top: 80px;
+  gap: 14px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: .85rem;
+  letter-spacing: .08em;
+  color: var(--accent);
+  margin: 36px 0 16px;
 }
-/* alternate image side on wide screens */
-.project:nth-of-type(even) .project-text { order: 2; }
-.project h3 { font-size: clamp(2rem, 4vw, 2.6rem); margin: .2rem 0 .7rem; }
+.group-head::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+}
+
+/* Whole card is one link to the project's detail page */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  color: var(--text);
+  scroll-margin-top: 80px;
+  transition: background .25s, border-color .25s, transform .25s;
+}
+.project-card::before,
+.project-card::after { z-index: 2; }
+.project-card:hover,
+.project-card:focus-visible { text-decoration: none; background: var(--panel-hi); border-color: var(--accent); }
+.project-card.reveal.visible:hover { transform: translateY(-3px); }
+.project-card:hover h3 { color: var(--accent); }
+
+.card-thumb { aspect-ratio: 16 / 10; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--bg); }
+.card-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.project-card:hover .card-thumb img { transform: scale(1.04); }
+.card-thumb .img-placeholder { aspect-ratio: auto; height: 100%; border: 0; }
+
+.card-body { flex: 1; display: flex; flex-direction: column; padding: 20px 22px 22px; }
+.card-body h3 { font-size: clamp(1.7rem, 3vw, 2.1rem); margin: .2rem 0 .5rem; transition: color .2s; }
+.card-body .summary { color: var(--muted); font-size: .95rem; margin: 0; }
+.card-body .tags { margin-top: 1rem; }
+.card-more {
+  margin-top: auto;
+  padding-top: 1.2rem;
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--accent);
+}
+.card-more::after { content: " →"; display: inline-block; transition: transform .2s; }
+.project-card:hover .card-more::after { transform: translateX(5px); }
+
+/* Featured card spans the full row, image beside the text */
+.project-card.featured { grid-column: 1 / -1; flex-direction: row; }
+.project-card.featured .card-thumb { flex: 0 0 55%; aspect-ratio: auto; min-height: 300px; border-bottom: 0; border-right: 1px solid var(--line); }
+.project-card.featured .card-body { padding: clamp(22px, 3vw, 34px); }
+.project-card.featured h3 { font-size: clamp(2rem, 4vw, 2.6rem); }
+
+@media (max-width: 760px) {
+  .project-card.featured { flex-direction: column; }
+  .project-card.featured .card-thumb { flex: none; aspect-ratio: 16 / 10; min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+}
 
 .tags { list-style: none; padding: 0; margin: 1.3rem 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tags li {
@@ -367,8 +421,63 @@ h1, h2, h3, h4 {
 .img-placeholder::before { content: "Coming Soon"; font-size: .85rem; color: var(--accent); }
 
 @media (max-width: 860px) {
-  .about-grid, .project { grid-template-columns: 1fr; }
-  .project:nth-of-type(even) .project-text { order: 0; }
+  .about-grid { grid-template-columns: 1fr; }
+}
+
+/* ============ Leadership / Experience ============ */
+.stack { display: grid; gap: 20px; }
+
+.lead-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 1.4rem; }
+.lead-item { background: var(--bg); border: 1px solid var(--line); border-left: 3px solid var(--accent); padding: 18px 20px; }
+.lead-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: .6rem; }
+.lead-head h4 { margin: 0; font-size: 1.4rem; }
+.lead-head h4 a { color: var(--text); }
+.lead-head h4 a:hover { color: var(--accent); }
+.lead-team { font-family: var(--font-mono); font-size: .75rem; color: var(--accent); white-space: nowrap; }
+.lead-item ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: .93rem; }
+.lead-item li + li { margin-top: .35em; }
+
+/* Content still to be filled in: dashed orange so it can't be missed */
+.todo { outline: 1px dashed var(--accent); outline-offset: 3px; color: var(--accent) !important; }
+
+/* ============ Project detail pages ============ */
+.detail { padding-top: clamp(96px, 14vw, 130px); }
+.back-link { font-family: var(--font-mono); font-size: .85rem; color: var(--muted); }
+.back-link:hover { color: var(--accent); text-decoration: none; }
+
+.detail-head { border-bottom: 2px solid var(--text); padding: 1.6rem 0 1.6rem; margin-bottom: 32px; }
+.detail-head h1 { font-size: clamp(3rem, 9vw, 5.5rem); margin: .3rem 0 .4rem; }
+.detail-lede { max-width: 680px; color: var(--muted); font-size: clamp(1.02rem, 2vw, 1.2rem); margin: 0; }
+
+.detail-layout { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 44px); align-items: start; }
+.spec-panel { position: sticky; top: 90px; }
+.spec { display: grid; grid-template-columns: auto 1fr; gap: 12px 18px; margin: 1rem 0 0; }
+.spec dt { font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); padding-top: .2em; }
+.spec dd { margin: 0; font-weight: 500; }
+.spec dt:not(:first-of-type), .spec dt:not(:first-of-type) + dd { border-top: 1px solid var(--line); padding-top: 12px; }
+
+.detail-section { margin-bottom: 36px; }
+.detail-section h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); padding-bottom: 6px; border-bottom: 1px solid var(--line); margin-bottom: .8em; }
+.prose ul { margin: 0 0 1em; padding-left: 1.2em; }
+.prose li + li { margin-top: .5em; }
+.prose li::marker { color: var(--accent); }
+
+.gallery-wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.gallery-wide figure:first-child:nth-last-child(odd) { grid-column: auto; }
+
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px; }
+.pager-link { color: var(--text); display: flex; flex-direction: column; gap: 4px; transition: background .25s, border-color .25s; }
+.pager-link strong { font-family: var(--font-head); font-size: 1.6rem; text-transform: uppercase; }
+.pager-link:hover { text-decoration: none; background: var(--panel-hi); border-color: var(--accent); }
+.pager-link:hover strong { color: var(--accent); }
+.pager-next { text-align: right; }
+
+@media (max-width: 860px) {
+  .detail-layout { grid-template-columns: 1fr; }
+  .spec-panel { position: static; order: -1; }
+}
+@media (max-width: 520px) {
+  .pager { grid-template-columns: 1fr; }
 }
 
 /* ============ Skills ============ */
@@ -437,3 +546,17 @@ h1, h2, h3, h4 {
   .gpa-fill { transition: none; }
   .scroll-hint span { animation: none; }
 }
+
+/* Project cards fade in like other .reveal blocks but lift faster on hover */
+.project-card.reveal { transition: opacity .8s ease, transform .3s ease, background .25s, border-color .25s; }
+.detail-body .detail-section:last-child { margin-bottom: 0; }
+.detail-body .detail-section:first-child h2 { margin-top: 0; }
+/* Featured image fills its half of the card and crops, so a portrait photo can't stretch the card */
+.project-card.featured .card-thumb { position: relative; }
+.project-card.featured .card-thumb img,
+.project-card.featured .card-thumb .img-placeholder { position: absolute; inset: 0; }
+@media (max-width: 760px) {
+  .project-card.featured .card-thumb img,
+  .project-card.featured .card-thumb .img-placeholder { position: static; }
+}
+.detail-layout { margin-bottom: 40px; }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RC Jet | Marco Villasuso</title>
+  <meta name="description" content="A ducted-fan RC jet I designed, simulated, 3D printed, and flew on my own over one summer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="detail-page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="nav scrolled">
+    <a href="../index.html" class="nav-logo">M. Villasuso</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#education">Education</a>
+      <a href="../index.html#projects" class="active">Projects</a>
+      <a href="../index.html#leadership">Leadership</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="section detail" id="top">
+    <a href="../index.html#projects" class="back-link">← All projects</a>
+
+    <div class="detail-head">
+      <div class="panel-head">
+        <p class="label accent">Solo Project</p>
+        <span class="label">Jul – Oct 2026</span>
+      </div>
+      <h1>RC Jet</h1>
+      <p class="detail-lede">A ducted-fan RC jet I designed, simulated, 3D printed, and flew on my own over one summer.</p>
+      <ul class="tags">
+        <li class="brand-onshape">Onshape</li><li>Solidworks Simulation</li><li>flow5</li><li>3D Printing</li>
+      </ul>
+    </div>
+
+    <div class="detail-layout">
+      <div class="detail-body panel">
+        <section class="detail-section reveal">
+          <h2>Overview</h2>
+          <div class="prose">
+            <p>
+              I spent a summer taking an aircraft through the whole design cycle by myself: a
+              ducted-fan RC jet that I designed, simulated, built, and flew.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Design &amp; analysis</h2>
+          <div class="prose">
+            <ul>
+              <li><strong>CAD.</strong> The airframe was modeled in
+                <span class="brand-onshape">Onshape</span>.</li>
+              <li><strong>Structures.</strong> I sized the wing against FEA wing-loading results
+                from SOLIDWORKS Simulation.</li>
+              <li><strong>Aerodynamics.</strong> Flow analysis in flow5 put the top speed at
+                about 50 mph.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Build</h2>
+          <div class="prose">
+            <p>
+              The whole airframe is 3D printed, which made it fast to iterate. It took three
+              design revisions to get to a flight-ready version, and most of the changes were to
+              the wing's internal geometry to make it stiffer.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Flight</h2>
+          <div class="prose">
+            <p>
+              On the first powered flight it stayed up for 30 seconds and landed safely in the
+              grass. It reached a peak altitude of about 65 feet. I had no altimeter on board,
+              so I used the building I was flying next to as my reference.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel spec-panel">
+        <p class="label accent">At a glance</p>
+        <dl class="spec">
+          <dt>Role</dt><dd>Solo: design, analysis, build, pilot</dd>
+          <dt>Propulsion</dt><dd>Ducted fan</dd>
+          <dt>Est. top speed</dt><dd>~50 mph (flow5)</dd>
+          <dt>Iterations</dt><dd>3 design revisions</dd>
+          <dt>First flight</dt><dd>30 s, ~65 ft peak</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="detail-section reveal">
+      <h2>Gallery</h2>
+      <div class="gallery gallery-wide">
+        <figure><img src="../assets/img/rc-jet/1.png" alt="RC jet CFD" loading="lazy" /><figcaption>flow5 simulation</figcaption></figure>
+        <figure><img src="../assets/img/rc-jet/2.png" alt="Wing FEA results" loading="lazy" /><figcaption>Wing loading</figcaption></figure>
+        <figure><img src="../assets/img/rc-jet/3.jpg" alt="RC jet laid out" loading="lazy" /><figcaption>Jet laid out before gluing</figcaption></figure>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="More projects">
+      <a class="panel pager-link" href="demosat.html"><span class="label">← Previous</span><strong>DemoSat</strong></a>
+      <a class="panel pager-link pager-next" href="../index.html#projects"><span class="label">Back to →</span><strong>All Projects</strong></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Marco Villasuso / Boulder, CO</p>
+  </footer>
+
+  <script src="../js/stars.js"></script>
+  <script src="../js/fx.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

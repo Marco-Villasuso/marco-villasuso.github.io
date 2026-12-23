@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regen Mk II | Marco Villasuso</title>
+  <meta name="description" content="The next engine after Mk I, built for long-duration, throttleable, gimbaled burns. I did the structural check on its thrust plate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="detail-page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="nav scrolled">
+    <a href="../index.html" class="nav-logo">M. Villasuso</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#education">Education</a>
+      <a href="../index.html#projects" class="active">Projects</a>
+      <a href="../index.html#leadership">Leadership</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="section detail" id="top">
+    <a href="../index.html#projects" class="back-link">← All projects</a>
+
+    <div class="detail-head">
+      <div class="panel-head">
+        <p class="label accent">Big Dumb Rockets / Propulsion</p>
+      </div>
+      <h1>Regen Mk II</h1>
+      <p class="detail-lede">The next engine after Mk I, built for long-duration, throttleable, gimbaled burns. I did the structural check on its thrust plate.</p>
+      <ul class="tags">
+        <li>FEA</li><li>CFD</li><li>Propulsion</li>
+      </ul>
+    </div>
+
+    <div class="detail-layout">
+      <div class="detail-body panel">
+        <section class="detail-section reveal">
+          <h2>Overview</h2>
+          <div class="prose">
+            <p>
+              Regen Mk II is the next step from <a href="regen-mk1.html">Mk I</a>: a
+              regeneratively cooled Ethanol/LOX engine designed for long-duration, throttleable,
+              gimbaled burns. In a regen engine the fuel runs through channels in the chamber
+              wall before it's injected, so it carries away heat that would otherwise melt the
+              engine. Longer burns, throttling, and gimbaling each make that thermal and
+              structural balance harder.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>What I did</h2>
+          <div class="prose">
+            <p>
+              The thrust plate is the part that carries the engine's thrust into the rest of
+              the structure. When the engine is gimbaled, the plate takes a sideways load and a
+              bending moment on top of the straight push of the thrust.
+            </p>
+            <p>
+              I modeled the existing thrust plate in SOLIDWORKS under 1,500 lbf of thrust with
+              thrust-vectoring loads applied. The factor of safety came out below 1, meaning
+              the plate was predicted to fail under the loads Mk II would put on it.
+            </p>
+            <p>
+              I wrote up the results with suggestions for a redesign and handed them to the
+              engineer responsible for the thrust plate.
+            </p>
+          </div>
+        </section>
+        <section class="detail-section reveal">
+          <h2>Results</h2>
+          <div class="prose">
+            <p>
+              The analysis caught an undersized part on paper, before it went near a test stand,
+              and gave the thrust plate's owner a starting point for the redesign.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel spec-panel">
+        <p class="label accent">At a glance</p>
+        <dl class="spec">
+          <dt>Engine</dt><dd>Regen Ethanol / LOX</dd>
+          <dt>Load case</dt><dd>1,500 lbf, thrust vectoring</dd>
+          <dt>Tool</dt><dd>SOLIDWORKS Simulation</dd>
+          <dt>Finding</dt><dd>Factor of safety below 1</dd>
+          <dt>Role</dt><dd>Structural analysis</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="detail-section reveal">
+      <h2>Gallery</h2>
+      <div class="gallery gallery-wide">
+        <figure><img src="../assets/img/regen-mk2/1.jpg" alt="Regen Mk II" loading="lazy" /><figcaption>Coming soon</figcaption></figure>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="More projects">
+      <a class="panel pager-link" href="regen-mk1.html"><span class="label">← Previous</span><strong>Regen Mk I</strong></a>
+      <a class="panel pager-link pager-next" href="demosat.html"><span class="label">Next →</span><strong>DemoSat</strong></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Marco Villasuso / Boulder, CO</p>
+  </footer>
+
+  <script src="../js/stars.js"></script>
+  <script src="../js/fx.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

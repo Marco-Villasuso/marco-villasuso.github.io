@@ -24,6 +24,7 @@
       <a href="#about">About</a>
       <a href="#education">Education</a>
       <a href="#projects">Projects</a>
+      <a href="#leadership">Leadership</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -47,7 +48,7 @@
 
     <!-- ===================== ABOUT ===================== -->
     <section id="about" class="section reveal">
-      <div class="section-head"><h2>About</h2><span class="sheet">Sheet 01 / 06</span></div>
+      <div class="section-head"><h2>About</h2><span class="sheet">Sheet 01 / 07</span></div>
       <div class="about-grid">
         <div class="panel prose">
           <p>
@@ -85,7 +86,7 @@
 
     <!-- ===================== EDUCATION ===================== -->
     <section id="education" class="section reveal">
-      <div class="section-head"><h2>Education</h2><span class="sheet">Sheet 02 / 06</span></div>
+      <div class="section-head"><h2>Education</h2><span class="sheet">Sheet 02 / 07</span></div>
       <article class="panel">
         <div class="panel-head">
           <h3>University of Colorado Boulder</h3>
@@ -104,219 +105,250 @@
     </section>
 
     <!-- ===================== PROJECTS ===================== -->
+    <!-- Each card links to a full write-up in projects/<name>.html -->
     <section id="projects" class="section">
-      <div class="section-head reveal"><h2>Projects</h2><span class="sheet">Sheet 03 / 06</span></div>
+      <div class="section-head reveal"><h2>Projects</h2><span class="sheet">Sheet 03 / 07</span></div>
+      <p class="section-intro reveal">Click a project for the full write-up, specs, and photos.</p>
 
-      <!-- ---------- Hopper Demo ---------- -->
-      <article class="project panel reveal" id="hopper-demo">
-        <div class="project-text">
-          <div class="panel-head">
-            <p class="label accent">Big Dumb Rockets / Team Lead</p>
-            <span class="label">Aug 2025 – Present</span>
-          </div>
-          <h3>Hopper Demo</h3>
-          <div class="prose">
-            <p>
-              Hopper Demo is BDR's scale testbed for the systems a flight vehicle needs:
-              landing suspension, guidance and control, thrust vectoring, flight dynamics, and
-              flight computers. It lets the team prove those systems at small scale, where
-              mistakes are cheap, before they're trusted on full-size hardware.
+      <h3 class="group-head reveal">Big Dumb Rockets</h3>
+      <div class="project-grid">
+        <a class="project-card featured panel reveal" href="projects/hopper-demo.html" id="hopper-demo">
+          <div class="card-thumb"><img src="assets/img/hopper/hoppa demo.png" alt="Hopper Demo" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="panel-head">
+              <p class="label accent">Team Lead</p>
+              <span class="label">Aug 2025 – Present</span>
+            </div>
+            <h3>Hopper Demo</h3>
+            <p class="summary">
+              A scale testbed for landing, guidance, and thrust vectoring. I lead a team of about
+              ten through trade studies, the interface control document, and PDR, on an $800 budget.
             </p>
-            <p>
-              As team lead, most of my work happens at the interfaces. Every BDR subteam owns
-              part of the vehicle, so I work with their co-leads to make sure those parts fit
-              together mechanically, electrically, and in software. I am currently taking a team of about ten
-              through trade studies, design work, and formal reviews, and we reached a preliminary design
-              that hit the scale targets without going over budget.
-            </p>
+            <ul class="tags"><li>Systems Integration</li><li>GNC</li><li>TVC</li><li>Leadership</li></ul>
+            <span class="card-more">View project</span>
           </div>
-          <ul class="tags">
-            <li>Systems Integration</li><li>GNC</li><li>TVC</li><li>Leadership</li>
-          </ul>
+        </a>
+
+        <a class="project-card panel reveal" href="projects/capacitive-fill.html" id="capacitive-fill">
+          <div class="card-thumb"><img src="assets/img/capacitive-fill/1.jpg" alt="Capacitive fill sensor" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="panel-head"><p class="label accent">Team Lead</p></div>
+            <h3>Capacitive Fill</h3>
+            <p class="summary">
+              A level sensor for cryogenic tanks. My team of three took it from design to
+              integration, and it read fill level to within ±5%.
+            </p>
+            <ul class="tags"><li class="tag-frost" data-fx="frost">Cryogenics</li><li>Sensors</li><li>Manufacturing</li></ul>
+            <span class="card-more">View project</span>
+          </div>
+        </a>
+
+        <a class="project-card panel reveal" href="projects/regen-mk1.html" id="regen-mk1">
+          <div class="card-thumb"><img src="assets/img/regen-mk1/2.jpeg" alt="Regen Mk I hot-fire" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="panel-head"><p class="label accent">Propulsion</p></div>
+            <h3>Regen Mk I</h3>
+            <p class="summary">
+              Integration, acceptance testing, and test-day ops for a ~800 lbf Ethanol/LOX hot-fire.
+              I caught an incorrectly attached pressure transducer before ignition.
+            </p>
+            <ul class="tags"><li>LOX Handling</li><li>Acceptance Testing</li><li class="tag-hotfire" data-fx="flame">Hot-Fire</li></ul>
+            <span class="card-more">View project</span>
+          </div>
+        </a>
+
+        <a class="project-card panel reveal" href="projects/regen-mk2.html" id="regen-mk2">
+          <div class="card-thumb"><img src="assets/img/regen-mk2/1.jpg" alt="Regen Mk II" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="panel-head"><p class="label accent">Propulsion</p></div>
+            <h3>Regen Mk II</h3>
+            <p class="summary">
+              FEA on the next engine's thrust plate under 1,500 lbf gimbal loads. It came out
+              below a factor of safety of 1, so I wrote up a redesign plan.
+            </p>
+            <ul class="tags"><li>FEA</li><li>CFD</li><li>Propulsion</li></ul>
+            <span class="card-more">View project</span>
+          </div>
+        </a>
+      </div>
+
+      <h3 class="group-head reveal">Other Projects</h3>
+      <div class="project-grid">
+        <a class="project-card featured panel reveal" href="projects/demosat.html" id="demosat">
+          <div class="card-thumb"><img src="assets/img/demosat/1.jpg" alt="Assembled DemoSat payload" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="panel-head"><p class="label accent">NASA DemoSat / Design Lead</p></div>
+            <h3>DemoSat</h3>
+            <p class="summary">
+              A high-altitude balloon payload for an ozone experiment. I led a team of five
+              through design, build, and environmental testing, and it flew to about 97,000 ft.
+            </p>
+            <ul class="tags"><li>Payload Design</li><li>Pneumatics</li><li>Environmental Testing</li><li>Leadership</li></ul>
+            <span class="card-more">View project</span>
+          </div>
+        </a>
+
+        <a class="project-card featured panel reveal" href="projects/rc-jet.html" id="rc-jet">
+          <div class="card-thumb"><img src="assets/img/rc-jet/3.jpg" alt="RC jet laid out" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="panel-head">
+              <p class="label accent">Solo Project</p>
+              <span class="label">Jul – Oct 2026</span>
+            </div>
+            <h3>RC Jet</h3>
+            <p class="summary">
+              A ducted-fan jet I designed in <span class="brand-onshape">Onshape</span>, checked
+              with FEA and flow5, 3D printed through three revisions, and flew for 30 seconds.
+            </p>
+            <ul class="tags"><li class="brand-onshape">Onshape</li><li>Solidworks Simulation</li><li>flow5</li><li>3D Printing</li></ul>
+            <span class="card-more">View project</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== LEADERSHIP ===================== -->
+    <section id="leadership" class="section reveal">
+      <div class="section-head"><h2>Leadership</h2><span class="sheet">Sheet 04 / 07</span></div>
+      <div class="stack">
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Big Dumb Rockets</h3>
+          <span class="label">Aug 2025 – Present</span>
         </div>
-        <div class="gallery">
-          <figure><img src="" alt="Coming soon" loading="lazy" /><figcaption>Coming Soon</figcaption></figure>
-          <figure><img src="" alt="Coming soon" loading="lazy" /><figcaption>Coming soon</figcaption></figure>
+        <p class="role">Team Lead, Hopper Demo &amp; Capacitive Fill</p>
+        <div class="prose">
+          <p>
+            I joined BDR doing hands-on work: cutting gaskets, LOX-cleaning plumbing, and
+            running checkouts for an engine's first hot-fire. Now I lead two of the team's
+            projects. Most of my job is making sure the people and the hardware
+            line up: everyone knows what they own, the interfaces are written down, and design
+            problems surface in a review instead of on the test stand.
+          </p>
+        </div>
+        <div class="lead-grid">
+          <div class="lead-item">
+            <div class="lead-head">
+              <h4><a href="projects/hopper-demo.html">Hopper Demo</a></h4>
+              <span class="lead-team">~10 people</span>
+            </div>
+            <ul>
+              <li>Work with the co-leads of every subteam that owns part of the vehicle</li>
+              <li>Wrote the interface control document for structures, electronics, and telemetry</li>
+              <li>Ran trade studies and design reviews on motor selection</li>
+              <li>Kept the vehicle within an $800 budget</li>
+              <li>Presented the preliminary design review to a panel of engineers and advisors</li>
+            </ul>
+          </div>
+          <div class="lead-item">
+            <div class="lead-head">
+              <h4><a href="projects/capacitive-fill.html">Capacitive Fill</a></h4>
+              <span class="lead-team">3 people</span>
+            </div>
+            <ul>
+              <li>Led the team from design through manufacturing and integration</li>
+              <li>Coordinated with machinists to fit the sensor into model tanks</li>
+              <li>Delivered a working sensor accurate to ±5% of fill height</li>
+            </ul>
+          </div>
         </div>
       </article>
 
-      <!-- ---------- Capacitive Fill ---------- -->
-      <article class="project panel reveal" id="capacitive-fill">
-        <div class="project-text">
-          <div class="panel-head">
-            <p class="label accent">Big Dumb Rockets / Team Lead</p>
-          </div>
-          <h3>Capacitive Fill</h3>
-          <div class="prose">
-            <p>
-              You can't look inside a tank of liquid oxygen, but during loading you need to
-              know exactly how full it is. Capacitive Fill is our answer: a level sensor built
-              into the tank. Liquid and vapor have different dielectric constants, so as the
-              liquid rises past the sensor its capacitance changes, and that change tells you
-              the fill level.
-            </p>
-            <p>
-              I led a team of three from design through manufacturing and integration, and
-              worked with machinists to fit the sensor into model tanks. In testing it tracked
-              the fill level from empty to full to within ±5%.
-            </p>
-          </div>
-          <ul class="tags">
-            <li class="tag-frost" data-fx="frost">Cryogenics</li><li>Sensors</li><li>Manufacturing</li>
-          </ul>
+      <article class="panel">
+        <div class="panel-head">
+          <h3>NASA DemoSat</h3>
         </div>
-        <div class="gallery">
-          <figure><img src="assets/img/capacitive-fill/1.jpg" alt="Capacitive fill sensor demo" loading="lazy" /><figcaption>Scale model of capacitor</figcaption></figure>
-          <figure><img src="assets/img/capacitive-fill/2.png" alt="Cryogenic testing" loading="lazy" /><figcaption>Cryogenic demonstration</figcaption></figure>
+        <p class="role">Design Lead</p>
+        <div class="lead-grid">
+          <div class="lead-item">
+            <div class="lead-head">
+              <h4><a href="projects/demosat.html">Ozone Balloon Payload</a></h4>
+              <span class="lead-team">5 people</span>
+            </div>
+            <ul>
+              <li>Led the team through design, manufacturing, testing, and assembly</li>
+              <li>Ran the redesign from a hexagonal concept to a box that fit the size limits</li>
+              <li>Reworked the plumbing around mechanical valves when the electric ones didn't arrive</li>
+              <li>Took the payload through cold, vacuum, UV, ozone, swing, and drop tests before it flew to ~97,000 ft</li>
+            </ul>
+          </div>
         </div>
       </article>
-
-      <!-- ---------- Regen Mk II ---------- -->
-      <article class="project panel reveal" id="regen-mk2">
-        <div class="project-text">
-          <div class="panel-head">
-            <p class="label accent">Big Dumb Rockets / Propulsion</p>
-          </div>
-          <h3>Regen Mk II</h3>
-          <div class="prose">
-            <p>
-              Regen Mk II is the next step from Mk I: a regeneratively cooled Ethanol/LOX engine
-              designed for long-duration, throttleable, gimbaled burns. In a regen engine the fuel
-              runs through channels in the chamber wall before it's injected, so it carries away
-              heat that would otherwise melt the engine. Longer burns, throttling, and gimbaling
-              each make that thermal and structural balance harder.
-            </p>
-            <p>
-              I contributed structural analysis, helping determine that our current thrust plate was incapable of withstanding the loads that our new Regen Mk II engine would put on it. I drafted up a plan for how to better improve the design and passed my results off to the engineer reponsible for designing it.
-            </p>
-          </div>
-          <ul class="tags">
-            <li>FEA</li><li>CFD</li><li>Propulsion</li>
-          </ul>
-        </div>
-        <div class="gallery">
-          <figure><img src="" alt="Coming soon" loading="lazy" /><figcaption>Coming soon</figcaption></figure>
-        </div>
-      </article>
-
-      <!-- ---------- Regen Mk I ---------- -->
-      <article class="project panel reveal" id="regen-mk1">
-        <div class="project-text">
-          <div class="panel-head">
-            <p class="label accent">Big Dumb Rockets / Propulsion</p>
-          </div>
-          <h3>Regen Mk I</h3>
-          <div class="prose">
-            <p>
-              Before an engine fires, every part has to be checked against what it's supposed to
-              be. On Mk I, I did hands-on integration and acceptance testing: inspecting
-              components, verifying the assembly, cutting gaskets, machining the injector
-              manifold, and LOX-cleaning the plumbing. That last step matters because any oil or
-              debris left in an oxygen line can ignite.
-            </p>
-            <p>
-              On test day I was on site helping troubleshoot problems as they came up, and the
-              engine completed a successful hot-fire at about 800 lbf of thrust. Afterward we
-              took it apart for post-test teardown analysis, reading the hardware for what the
-              firing did to it and carrying those lessons into Mk II.
-            </p>
-          </div>
-          <ul class="tags">
-            <li>LOX Handling</li><li>Acceptance Testing</li><li class="tag-hotfire" data-fx="flame">Hot-Fire</li>
-          </ul>
-        </div>
-        <div class="gallery">
-          <figure><img src="assets/img/regen-mk1/2.jpeg" alt="Regen Mk I hot-fire" loading="lazy" /><figcaption>Regen Mk I hot-firing</figcaption></figure>
-          <figure><img src="assets/img/regen-mk1/1.png" alt="Regen Mk I hardware" loading="lazy" /><figcaption>Regek Mk I with ignitors</figcaption></figure>
-        </div>
-      </article>
-
-      <!-- ---------- RC Jet ---------- -->
-      <article class="project panel reveal" id="rc-jet">
-        <div class="project-text">
-          <div class="panel-head">
-            <p class="label accent">Solo Project</p>
-            <span class="label">Jul – Oct 2026</span>
-          </div>
-          <h3>RC Jet</h3>
-          <div class="prose">
-            <p>
-              I spent a summer taking an aircraft through the whole design cycle by myself: a
-              ducted-fan RC jet that I designed, simulated, built, and flew. The airframe was
-              modeled in <span class="brand-onshape">Onshape</span>, the wing was sized against
-              FEA wing-loading results from SOLIDWORKS, and flow analysis in flow5 put the top
-              speed at about 50 mph. The first flight went well, achieving a peak altitude of about 65 feet, though I had no altimeter on board so I used the building I was flying by as my reference.
-            </p>
-            <p>
-              The whole airframe is 3D printed, which made it fast to iterate. It took three
-              design revisions to get to a flight-ready version. On the first powered flight it
-              stayed up for 30 seconds and landed safely in the grass.
-            </p>
-          </div>
-          <ul class="tags">
-            <li class="brand-onshape">Onshape</li><li>Solidworks Simulation</li><li>flow5</li><li>3D Printing</li>
-          </ul>
-        </div>
-        <div class="gallery">
-          <figure><img src="assets/img/rc-jet/1.png" alt="RC jet CFD" loading="lazy" /><figcaption>flow5 simulation</figcaption></figure>
-          <figure><img src="assets/img/rc-jet/2.png" alt="Wing FEA results" loading="lazy" /><figcaption>Wing loading</figcaption></figure>
-          <figure><img src="assets/img/rc-jet/3.jpg" alt="RC jet laid out" loading="lazy" /><figcaption>Jet laid out before gluing</figcaption></figure>
-        </div>
-      </article>
+      </div>
     </section>
 
     <!-- ===================== EXPERIENCE ===================== -->
     <section id="experience" class="section reveal">
-      <div class="section-head"><h2>Experience</h2><span class="sheet">Sheet 04 / 06</span></div>
-      <article class="panel">
-        <div class="panel-head">
-          <h3>CU Book Store</h3>
-          <span class="label">Aug 2024 – Present</span>
-        </div>
-        <p class="role">Student Lead for Technology (Dec 2024 – Present)</p>
-        <div class="prose">
-          <p>
-            I keep the store's technical equipment running: 3D printers, laser cutters, computers,
-            tablets, kiosks, and the CAD stations students depend on. When something breaks, I
-            diagnose it, fix it or coordinate the repair, and get it back into service.
-          </p>
-          <p>
-            As a lead I also look after the people side. I tested and rolled out a new rental
-            system, trained staff on new equipment and procedures, and handled employee training
-            and performance evaluations while dividing up technical work across the team.
-          </p>
-        </div>
-      </article>
+      <div class="section-head"><h2>Experience</h2><span class="sheet">Sheet 05 / 07</span></div>
+      <div class="stack">
+        <article class="panel">
+          <div class="panel-head">
+            <h3>CU Book Store</h3>
+            <span class="label">Aug 2024 – Present</span>
+          </div>
+          <p class="role">Student Lead for Technology (Dec 2024 – Present)</p>
+          <div class="prose">
+            <p>
+              I keep the store's technical equipment running: 3D printers, laser cutters, computers,
+              tablets, kiosks, and the CAD stations students depend on. When something breaks, I
+              diagnose it, fix it or coordinate the repair, and get it back into service.
+            </p>
+            <p>
+              As a lead I also look after the people side. I tested and rolled out a campus-wide
+              rental system for 200 computers, which brought in more than <strong>$80,000</strong>
+              in net revenue in its first year, and trained staff on the new equipment and
+              procedures. I also handle employee training and performance evaluations and divide
+              up technical work across the team, which has grown from 4 to 8 people.
+            </p>
+          </div>
+        </article>
+
+        <!-- TODO(Marco): fill in dates, location, and what you did as Zone Manager, then delete the .todo spans -->
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Raising Cane's</h3>
+            <span class="label todo">Mar 2022 - Aug 2024</span>
+          </div>
+          <p class="role">Zone Manager</p>
+          <div class="prose">
+            <p class="todo">
+              Add 2–4 sentences here: how many crew you ran per shift, what you were responsible
+              for (opening/closing, training, food safety, cash, scheduling), and one concrete
+              result if you have one.
+            </p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <!-- ===================== SKILLS ===================== -->
     <section id="skills" class="section reveal">
-      <div class="section-head"><h2>Technical Skills</h2><span class="sheet">Sheet 05 / 06</span></div>
+      <div class="section-head"><h2>Technical Skills</h2><span class="sheet">Sheet 06 / 07</span></div>
       <p class="section-intro">Hover over a skill (or tap it on mobile) to see where I've used it.</p>
       <div class="skills-grid">
         <div class="skill-group panel" tabindex="0">
           <h4>CAD</h4><p>SOLIDWORKS, <span class="brand-onshape">Onshape</span></p>
-          <p class="used-in">Used on <a href="#rc-jet">RC Jet</a></p>
+          <p class="used-in">Used on <a href="projects/rc-jet.html">RC Jet</a></p>
         </div>
         <div class="skill-group panel" tabindex="0">
           <h4>FEA</h4><p>SOLIDWORKS Simulation</p>
-          <p class="used-in">Used on <a href="#rc-jet">RC Jet</a>, <a href="#regen-mk2">Regen Mk II</a></p>
+          <p class="used-in">Used on <a href="projects/rc-jet.html">RC Jet</a>, <a href="projects/regen-mk2.html">Regen Mk II</a></p>
         </div>
         <div class="skill-group panel" tabindex="0">
           <h4>CFD</h4><p>Ansys Fluent, flow5</p>
-          <p class="used-in">Used on <a href="#rc-jet">RC Jet</a>, <a href="#regen-mk2">Regen Mk II</a></p>
+          <p class="used-in">Used on <a href="projects/rc-jet.html">RC Jet</a>, <a href="projects/regen-mk2.html">Regen Mk II</a></p>
         </div>
         <div class="skill-group panel" tabindex="0">
           <h4>Manufacturing</h4><p>3D printing (PLA, ABS, ASA, SLA), laser cutting, 2-axis CNC, MIG welding</p>
-          <p class="used-in">Used on <a href="#rc-jet">RC Jet</a>, <a href="#regen-mk1">Regen Mk I</a>, <a href="#capacitive-fill">Capacitive Fill</a></p>
+          <p class="used-in">Used on <a href="projects/rc-jet.html">RC Jet</a>, <a href="projects/regen-mk1.html">Regen Mk I</a>, <a href="projects/capacitive-fill.html">Capacitive Fill</a></p>
         </div>
         <div class="skill-group panel" tabindex="0">
           <h4>Systems</h4><p>Systems integration, flight hardware, propulsion systems, cryogenic systems</p>
-          <p class="used-in">Used on <a href="#hopper-demo">Hopper Demo</a>, <a href="#capacitive-fill">Capacitive Fill</a>, <a href="#regen-mk1">Regen Mk I</a></p>
+          <p class="used-in">Used on <a href="projects/hopper-demo.html">Hopper Demo</a>, <a href="projects/capacitive-fill.html">Capacitive Fill</a>, <a href="projects/regen-mk1.html">Regen Mk I</a>, <a href="projects/demosat.html">DemoSat</a></p>
         </div>
         <div class="skill-group panel" tabindex="0">
           <h4>Testing &amp; Ops</h4><p>Engine hot-fires, hardware acceptance testing, LOX handling, troubleshooting</p>
-          <p class="used-in">Used on <a href="#regen-mk1">Regen Mk I</a>, <a href="#capacitive-fill">Capacitive Fill</a></p>
+          <p class="used-in">Used on <a href="projects/regen-mk1.html">Regen Mk I</a>, <a href="projects/capacitive-fill.html">Capacitive Fill</a>, <a href="projects/demosat.html">DemoSat</a></p>
         </div>
         <div class="skill-group panel" tabindex="0">
           <h4>Programming</h4><p>C &amp; C++, Python, MATLAB, Lua</p>
@@ -326,7 +358,7 @@
 
     <!-- ===================== CONTACT ===================== -->
     <section id="contact" class="section reveal contact">
-      <div class="section-head"><h2>Contact</h2><span class="sheet">Sheet 06 / 06</span></div>
+      <div class="section-head"><h2>Contact</h2><span class="sheet">Sheet 07 / 07</span></div>
       <div class="panel contact-panel">
         <p>
           I'm looking for internships and co-ops in propulsion, flight systems, and integration.
